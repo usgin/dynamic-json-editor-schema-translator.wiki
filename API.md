@@ -11,6 +11,14 @@ _**Response**_
 
 Metadata Editor application for requested record
 
+_**GET - /publish/faq**_
+
+Request for help page
+
+_**Response**_
+
+Html/application
+
 _**GET - /hasMdEdits?docID**_
 
 Editor request for a single document
