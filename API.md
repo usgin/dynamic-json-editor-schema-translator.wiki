@@ -28,6 +28,18 @@ _**Response**_
 
 json {"edited":"true"}
 
+_**GET - /cintest?schema**_
+
+Get a D3 json schema  
+* Parameter - schema string, the filename of the requested schema  
+
+_**Response**_
+
+application/json
+
+
+
+
 
 
 
