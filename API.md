@@ -8,7 +8,7 @@ Editor request for a single document. If the record has been previously edited, 
 
 * Parameter - docID string, primaryKey for record  
 
-_**Response**_
+_***Response***_
 
 Metadata Editor application for requested record
 
