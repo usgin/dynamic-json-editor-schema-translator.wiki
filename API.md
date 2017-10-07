@@ -4,7 +4,8 @@
 
 _**GET - /?docID**_
 
-Editor request for a single document
+Editor request for a single document. If the record has been previously edited, data is retrieved from the editedRecord collection, other retrieved from the records collection.
+
 * Parameter - docID string, primaryKey for record  
 
 _**Response**_
