@@ -1,4 +1,4 @@
-The JSON schema editor uses the d3.js library tree object (d3.tree d3-jhierarcy) as root object.  The tree object requires a specific json format for incoming data to build the visual graphic tree.  
+The JSON schema editor uses the d3.js library tree object (d3.tree d3-jhierarcy) as root object.  The tree object requires a specific json format for incoming data to build the visual graphic tree.  Additional properties are defined that control the behavior of the editor elements. Using the subschema definition, a complex metadata schema can be divided into a number of subschemas (which are separate screens or pages of edit display) to simplify the editing process.
 
 https://github.com/d3/d3-hierarchy/blob/master/README.md#tree
 
@@ -35,19 +35,12 @@ ref - The path relative to  root for the field for both read and write. Defeault
       Example - "metadataProperties.metadataContact.relatedAgent.agentRole.contactEmail"
  If the reference is to an Array “itemNode[]”, then the source will iterate and build an object for each array item.
 
-required - indicates if field is required per metadata specification. true or false
-
+required - indicates if field is required per metadata specification. true or false. This affects how connecting links are displayed for the element
 root - alternate schema root - should only be placed on root object
-
 rootType - type of root element, array or object.
-
 rootKey - if array or object, key lookup of require root element..
-
 value - data value, schema can contain a default value, populated when data is loaded  
-
 viewstate - collapse or expand for default behavior when opening.
-
 hidden – Boolean.
-
 Xoffset, yoffset – allows customization of node positions in the tree layout to improve the look and feel of a schema.
 
