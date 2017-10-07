@@ -1,5 +1,3 @@
-# **DyJest Wiki**
-
 ## **API**
 
 _**GET - /?docID**_
