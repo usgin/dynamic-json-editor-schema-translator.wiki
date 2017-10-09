@@ -36,6 +36,27 @@ _**Response**_
 
 application/json
 
+_**GET - /hasMdEdits?docID**_
+
+Editor request for a single document
+* Parameter - docID string, primaryKey for record  
+
+_**Response**_
+
+json {"edited":"true"}
+
+_**GET - /getDiff?docID**_
+
+Returns the metadataRecordLineageItems object from the editedRecords collection for a single record
+
+* Parameter - docID string, primaryKey for record  
+
+_**Response**_
+
+application/json
+
+
+
 
 
 
