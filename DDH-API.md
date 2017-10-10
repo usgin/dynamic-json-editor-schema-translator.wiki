@@ -8,7 +8,7 @@ Editor request for a single document. If the record has been previously edited, 
 
 _***Response***_
 
-Metadata Editor application for requested record
+Html/application - Metadata Editor application for requested record
 
 _**GET - /publish/faq**_
 
