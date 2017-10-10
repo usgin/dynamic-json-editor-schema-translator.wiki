@@ -49,6 +49,45 @@ _**Response**_
 application/json
 
 
+_**GET - /url_status?url**_
+
+Use the npm urlToCheck library to perform quick header response to verify if link is active. 
+
+* Parameter - url string
+
+_**Response**_
+
+application/json 
+true/false
+
+
+_**GET - /url_header?url**_
+
+Use the standard http request/response to retrieve link and return page info
+
+* Parameter - url string 
+
+_**Response**_
+
+application/json 
+
+{"statusCode":200,
+ "content-type":"text/html; charset=ISO-8859-1",
+ "request":{"uri":
+ {"protocol":"http:",
+  "slashes":true,
+  "auth":null,
+  "host":"www.google.com",
+  "port":80,
+  "hostname":"www.google.com",
+  "hash":null,
+  "search":null,"query":null,"pathname":"/","path":"/",
+  "href":"http://www.google.com/"},
+  "method":"GET","headers":{"referer":"http://google.com/"}}}
+
+
+
+
 
 
 
