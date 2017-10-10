@@ -20,7 +20,8 @@ Html/application
 
 _**GET - /hasMdEdits?docID**_
 
-Editor request for a single document
+Check if the document has been edited within DDH, if the record exists in the editedRecord collection.
+
 * Parameter - docID string, primaryKey for record  
 
 _**Response**_
